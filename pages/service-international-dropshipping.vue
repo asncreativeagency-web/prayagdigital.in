@@ -53,10 +53,10 @@ const serviceData = {
 
 
 useHead({
-  title: 'International Dropshipping Setup | 100x Dropship',
+  title: 'International Dropshipping Setup | Prayag Digital',
   meta: [
     { name: 'description', content: 'Establish a highly profitable global e-commerce brand. Expert international dropshipping setups, automated fulfillment, multi-currency checkouts, and premium supplier integrations.' },
-    { property: 'og:title', content: 'International Dropshipping Setup | 100x Dropship' },
+    { property: 'og:title', content: 'International Dropshipping Setup | Prayag Digital' },
     { property: 'og:description', content: 'Establish a highly profitable global e-commerce brand. Expert setups, automated fulfillment, multi-currency checkouts, and premium integrations.' },
   ],
 });

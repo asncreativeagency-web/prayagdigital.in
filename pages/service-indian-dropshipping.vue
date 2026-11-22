@@ -53,10 +53,10 @@ const serviceData = {
 
 
 useHead({
-  title: 'Indian Dropshipping Complete Setup | 100x Dropship',
+  title: 'Indian Dropshipping Complete Setup | Prayag Digital',
   meta: [
-    { name: 'description', content: 'Launch and scale your local e-commerce business in India with 100x Dropship. Expert product sourcing, COD optimization, RTO reduction, and local supplier setups.' },
-    { property: 'og:title', content: 'Indian Dropshipping Complete Setup | 100x Dropship' },
+    { name: 'description', content: 'Launch and scale your local e-commerce business in India with Prayag Digital. Expert product sourcing, COD optimization, RTO reduction, and local supplier setups.' },
+    { property: 'og:title', content: 'Indian Dropshipping Complete Setup | Prayag Digital' },
     { property: 'og:description', content: 'Launch and scale your local e-commerce business in India. Expert product sourcing, COD optimization, RTO reduction, and local setups.' },
   ],
 });

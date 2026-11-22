@@ -5,32 +5,29 @@
         <div class="col-lg-4 valign">
           <div class="sec-head info-box full-width md-mb80">
             <div class="phone fz-30 fw-600 underline main-color">
-              <a href="tel:+918858185272">+91 88581 85272</a>
+              <a href="tel:+919235462307">+91 92354 62307</a>
             </div>
             <div class="morinfo mt-50 pb-30 bord-thin-bottom">
               <h6 class="mb-15">Address</h6>
               <p>
-                Vishanpuri Colony, Lane No: 6 <br />
-                Mundera Ponghatpul, Prayagraj <br />
-                211012
+                Plot No 33, Lane No 5 <br />
+                Vishanpuri Colony, Mundera, Prayagraj <br />
+                211011
               </p>
             </div>
             <div class="morinfo mt-30 pb-30 bord-thin-bottom">
               <h6 class="mb-15">Email</h6>
-              <p><a href="mailto:100xdropship@gmail.com">100xdropship@gmail.com</a></p>
+              <p><a href="mailto:prayagdigital.in@gmail.com">prayagdigital.in@gmail.com</a></p>
             </div>
 
             <div class="social-icon mt-50">
-              <a href="https://whatsapp.com/channel/0029VbBkX6k7YSd6T7j1pw1o" target="_blank" rel="noopener noreferrer">
+              <a href="https://whatsapp.com/channel/0029VbBFNw9DzgT3yoACmM3J" target="_blank" rel="noopener noreferrer">
                 <i class="fab fa-whatsapp"></i>
               </a>
-              <a href="https://www.youtube.com/@100xdropship" target="_blank" rel="noopener noreferrer">
-                <i class="fab fa-youtube"></i>
-              </a>
-              <a href="https://www.instagram.com/100xdropship_?igsh=MXJxeGl3N3Q5MXoxMw==" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.instagram.com/prayag.digital?stkn=MWFxMDM4eDgzamJxZg==" target="_blank" rel="noopener noreferrer">
                 <i class="fab fa-instagram"></i>
               </a>
-              <a href="https://www.linkedin.com/in/e-com-adarsh-848132381/" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.linkedin.com/in/prayag-digital-871b05437" target="_blank" rel="noopener noreferrer">
                 <i class="fab fa-linkedin-in"></i>
               </a>
             </div>

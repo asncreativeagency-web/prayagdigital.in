@@ -53,10 +53,10 @@ const serviceData = {
 
 
 useHead({
-  title: 'Brand Building & Logo Design | 100x Dropship',
+  title: 'Brand Building & Logo Design | Prayag Digital',
   meta: [
-    { name: 'description', content: 'Stand out with a high-value e-commerce brand identity. Custom logo designs, typography, brand value guidelines, and premium voice designs by 100x Dropship.' },
-    { property: 'og:title', content: 'Brand Building & Logo Design | 100x Dropship' },
+    { name: 'description', content: 'Stand out with a high-value e-commerce brand identity. Custom logo designs, typography, brand value guidelines, and premium voice designs by Prayag Digital.' },
+    { property: 'og:title', content: 'Brand Building & Logo Design | Prayag Digital' },
     { property: 'og:description', content: 'Stand out with a high-value e-commerce brand identity. Custom logo designs, typography, and premium voice designs.' },
   ],
 });

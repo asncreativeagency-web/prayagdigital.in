@@ -53,10 +53,10 @@ const serviceData = {
 
 
 useHead({
-  title: 'Shopify Website Development | 100x Dropship',
+  title: 'Shopify Website Development | Prayag Digital',
   meta: [
-    { name: 'description', content: 'Custom Shopify store development by 100x Dropship. We build high-converting e-commerce stores with stunning designs, optimized for sales and user experience.' },
-    { property: 'og:title', content: 'Shopify Website Development | 100x Dropship' },
+    { name: 'description', content: 'Custom Shopify store development by Prayag Digital. We build high-converting e-commerce stores with stunning designs, optimized for sales and user experience.' },
+    { property: 'og:title', content: 'Shopify Website Development | Prayag Digital' },
     { property: 'og:description', content: 'High-converting Shopify stores designed for sales and user experience.' },
   ],
 });

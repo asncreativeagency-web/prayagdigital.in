@@ -53,10 +53,10 @@ const serviceData = {
 
 
 useHead({
-  title: 'Lead Generation Services | 100x Dropship',
+  title: 'Lead Generation Services | Prayag Digital',
   meta: [
-    { name: 'description', content: 'Acquire high-intent sales-ready leads for your e-commerce brand. Data-driven acquisition campaigns, custom landing page funnels, and marketing automation by 100x Dropship.' },
-    { property: 'og:title', content: 'Lead Generation Services | 100x Dropship' },
+    { name: 'description', content: 'Acquire high-intent sales-ready leads for your e-commerce brand. Data-driven acquisition campaigns, custom landing page funnels, and marketing automation by Prayag Digital.' },
+    { property: 'og:title', content: 'Lead Generation Services | Prayag Digital' },
     { property: 'og:description', content: 'Acquire high-intent sales-ready leads for your e-commerce brand. Data-driven acquisition campaigns, funnels, and marketing automation.' },
   ],
 });
