@@ -124,3 +124,4 @@ html body .navbar .pd-theme-item{display:flex;align-items:center}
 html body .navbar .pd-theme-item button.pd-theme{width:40px;height:40px;padding:0;margin:0 6px;order:0}
 html body .navbar .pd-theme-item button.pd-theme em{display:none}
 @media (max-width:991px){html body .navbar .pd-theme-item{padding:8px 0}html body .navbar .navbar-toggler{margin-left:auto}}
+@media (max-width:991px){html body .navbar .pd-theme-item button.pd-theme{margin-left:30px}}
