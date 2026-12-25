@@ -154,13 +154,14 @@
               <span class="rolling-text">Contact</span>
             </NuxtLink>
           </li>
-        </ul>
-      </div>
-
-      <button type="button" class="pd-theme" aria-label="Switch between white and dark theme">
+          <li class="nav-item pd-theme-item">
+            <button type="button" class="pd-theme" aria-label="Switch between white and dark theme">
         <span class="pd-l"><i class="fas fa-moon"></i><em>Dark</em></span>
         <span class="pd-d"><i class="fas fa-sun"></i><em>White</em></span>
       </button>
+          </li>
+        </ul>
+      </div>
 
       <div class="contact-button">
         <NuxtLink

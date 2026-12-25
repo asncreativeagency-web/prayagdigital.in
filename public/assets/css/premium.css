@@ -118,3 +118,9 @@ html.pd-dark .page-header.page-header{background:radial-gradient(40% 90% at 18% 
 html.pd-dark .pd-case{background:#0c2233!important;border-color:rgba(255,255,255,.1)}
 html.pd-dark .pd-cta-btn,html.pd-dark .pd-cta-btn span{color:#4e00eb!important}
 html.pd-dark .pd-visual div{background:transparent}
+
+/* Theme button lives inside the menu as a small round icon */
+html body .navbar .pd-theme-item{display:flex;align-items:center}
+html body .navbar .pd-theme-item button.pd-theme{width:40px;height:40px;padding:0;margin:0 6px;order:0}
+html body .navbar .pd-theme-item button.pd-theme em{display:none}
+@media (max-width:991px){html body .navbar .pd-theme-item{padding:8px 0}html body .navbar .navbar-toggler{margin-left:auto}}
