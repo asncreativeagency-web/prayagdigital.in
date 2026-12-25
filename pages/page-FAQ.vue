@@ -10,7 +10,6 @@
         <Header />
         <FAQS />
         <Numbers />
-        <Testimonials />
         <Blog />
         <Marq2 />
       </main>
@@ -26,8 +25,7 @@ import LoadingScreen from '@/components/common/loader';
 import Footer from '@/components/common/Footer';
 import Navbar from '@/components/common/Navbar';
 import Marq2 from '@/components/common/Marq2';
-import Blog from '@/components/home-main/Blog';
-import Testimonials from '@/components/home-creative-agency/Testimonials';
+import Blog from '@/components/home-digital-agency/Blog';
 import Header from '@/components/page-FAQ/Header';
 import FAQS from '@/components/page-FAQ/FAQS';
 import Numbers from '@/components/page-FAQ/Numbers';

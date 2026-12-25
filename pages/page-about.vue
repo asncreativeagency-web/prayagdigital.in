@@ -12,7 +12,6 @@
         <Numbers />
         <Services />
         <Team />
-        <Testimonials />
         <Blog />
         <Marq2 />
       </main>
@@ -28,9 +27,8 @@ import LoadingScreen from '@/components/common/loader';
 import Footer from '@/components/common/Footer';
 import Navbar from '@/components/common/Navbar';
 import Marq2 from '@/components/common/Marq2';
-import Blog from '@/components/home-main/Blog';
+import Blog from '@/components/home-digital-agency/Blog';
 import Team from '@/components/home-modern-studio/Team';
-import Testimonials from '@/components/home-modern-studio/Testimonials';
 import Header from '@/components/page-about/Header';
 import Intro from '@/components/page-about/Intro';
 import Numbers from '@/components/page-about/Numbers';
@@ -40,7 +38,7 @@ useHead({
   title: 'About Us | Prayag Digital',
   meta: [
     { name: 'description', content: 'Learn more about Prayag Digital, a results-driven digital marketing agency committed to helping businesses grow through innovative strategies and creative excellence.' },
-    { property: 'og:title', content: 'About Prayag Digital | Digital Marketing Agency' },
+    { property: 'og:title', content: 'About Prayag Digital | Performance Marketing Agency' },
     { property: 'og:description', content: 'Discover our story, our mission, and the team behind our results-driven digital marketing solutions.' },
   ],
 });

@@ -1,0 +1,120 @@
+/* Premium layer. Remove this file's line in nuxt.config.ts to switch it off. Colours = logo colours. */
+.pd-reveal{opacity:0;translate:0 36px;transition:opacity .8s ease,translate .8s cubic-bezier(.16,1,.3,1),transform .4s ease,box-shadow .4s ease}
+.pd-reveal.pd-in{opacity:1;translate:0 0}
+header.header-digital{position:relative;overflow:hidden;isolation:isolate}
+header.header-digital::after{content:'';position:absolute;inset:-10%;z-index:-1;pointer-events:none;
+ background:radial-gradient(38% 40% at 80% 22%,rgba(78,0,235,.13),transparent 70%),radial-gradient(32% 36% at 12% 70%,rgba(246,120,0,.11),transparent 70%);
+ animation:pd-drift 12s ease-in-out infinite alternate}
+.header-digital .caption h1{animation:pd-rise 1s cubic-bezier(.16,1,.3,1) .7s both}
+.header-digital .caption .col-lg-8 h1{animation-delay:.88s}
+.header-digital .caption p{animation:pd-rise 1s cubic-bezier(.16,1,.3,1) 1.05s both}
+.intro-accord .img img,.testimonials .fix-img img{animation:pd-float 6s ease-in-out infinite}
+.serv-item,.services .item,.blog .item,.accordion .item{transition:transform .4s ease,box-shadow .4s ease,border-color .4s ease}
+@media (hover:hover){.serv-item:hover,.services .item:hover,.blog .item:hover{transform:translateY(-8px);border-color:rgba(78,0,235,.4)!important;box-shadow:0 22px 45px rgba(78,0,235,.13)!important}}
+.serv-item:active,.services .item:active,.blog .item:active{transform:scale(.985)}
+.testimonials .pd-progress{position:relative;height:3px;background:rgba(0,60,90,.1);border-radius:3px;overflow:hidden;margin-top:18px}
+.testimonials .pd-progress .swiper-pagination-progressbar-fill{position:absolute;inset:0;background:linear-gradient(90deg,#4e00eb,#f67800);transform-origin:left;transform:scaleX(0)}
+.pd-wa{display:none}
+@keyframes pd-rise{from{opacity:0;translate:0 40px}to{opacity:1;translate:0 0}}
+@keyframes pd-float{50%{translate:0 -14px}}
+@keyframes pd-drift{to{translate:-4% 3%}}
+@media (max-width:767px){
+ .section-padding{padding-top:64px!important;padding-bottom:64px!important}
+ .page-header.section-padding{padding-top:24px!important;padding-bottom:24px!important}
+ .page-header .container.pt-80{padding-top:92px!important}
+ .page-header+section.section-padding{padding-top:24px!important}
+ .intro-accord .img{max-width:170px;margin-left:auto;margin-right:auto}
+ .accordion .item .title h6{padding-right:40px;line-height:1.5}
+ footer a:not(.hover-anim):not(.logo){display:inline-block;padding:7px 0}
+ footer .social-icon a,.cont-info .social-icon a{min-width:44px;min-height:44px}
+ .sub-title{letter-spacing:1px}
+ .pd-wa{display:flex;align-items:center;justify-content:center;width:48px;position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:999;height:48px;border-radius:50%;opacity:0;visibility:hidden;transition:opacity .3s;background:#4e00eb;color:#fff!important;font-size:24px;box-shadow:0 10px 28px rgba(78,0,235,.35)}
+ .pd-wa.pd-show{opacity:1;visibility:visible}
+}
+@media (prefers-reduced-motion:reduce){
+ header.header-digital::after,.header-digital .caption h1,.header-digital .caption p,.intro-accord .img img,.testimonials .fix-img img{animation:none}
+ .pd-reveal{opacity:1;translate:none;transition:none}
+}
+@media (hover:none){.cursor{display:none!important}}
+
+/* Footer: top menu slides away so the logo shows once */
+.navbar{transition:translate .35s ease}
+html.pd-at-footer .navbar{translate:0 -110%}
+footer.clean-footer .container{padding-top:56px!important}
+@media (min-width:992px){footer.clean-footer .brand-logo{margin-top:-18px}}
+
+/* White / dark button in the header */
+.navbar .pd-theme{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 18px;margin:0 12px;border-radius:30px;border:2px solid #4e00eb;background:#f3eeff;color:#4e00eb;font-size:15px;font-weight:600;line-height:1;cursor:pointer;transition:background .25s,color .25s}
+.navbar .pd-theme:hover{background:#4e00eb;color:#fff}
+.pd-theme span{display:inline-flex;align-items:center;gap:8px}
+.pd-theme em{font-style:normal}
+.pd-theme .pd-d{display:none}
+html.pd-dark .pd-theme .pd-d{display:inline-flex}
+html.pd-dark .pd-theme .pd-l{display:none}
+html.pd-dark .navbar .pd-theme{background:#f67800;border-color:#f67800}
+html.pd-dark .navbar .pd-theme :is(span,em,i){color:#06141f!important}
+.navbar .pd-theme:hover :is(span,em,i){color:#fff}
+@media (max-width:991px){.navbar .pd-theme{margin:0 10px 0 auto;width:44px;padding:0}.pd-theme em{display:none}}
+@media (min-width:992px) and (max-width:1399px){.navbar .pd-theme{margin:0 8px;padding:0 13px}.navbar .navbar-nav .nav-link{padding-left:9px!important;padding-right:9px!important}}
+
+/* Dark theme (logo navy, violet, orange) */
+html.pd-dark,html.pd-dark body,html.pd-dark .main-bg,html.pd-dark footer,html.pd-dark header,html.pd-dark section,html.pd-dark .sub-bg,html.pd-dark .page-header.bg-img,html.pd-dark .loader-wrap-heading,html.pd-dark .testimonials .item{background-color:#06141f!important}
+html.pd-dark .header.bg-img:before,html.pd-dark [data-overlay-dark]:before{background:#06141f!important}
+html.pd-dark .navbar,html.pd-dark .navbar .dropdown-menu,html.pd-dark .navbar .navbar-collapse .dropdown-menu{background:#081a28!important;border-color:rgba(255,255,255,.08)!important}
+html.pd-dark .serv-item,html.pd-dark .services-inter .item,html.pd-dark .services .item,html.pd-dark .blog .item,html.pd-dark .post-item,html.pd-dark .cont-info,html.pd-dark .accordion .item{background:#0c2233!important;border-color:rgba(255,255,255,.1)!important;box-shadow:none!important}
+html.pd-dark :is(h1,h2,h3,h4,h5,h6,p,li,a,span,label,small,strong,blockquote,div){color:#e8eef6!important}
+html.pd-dark :is(.main-color,.sub-title.main-color,.main-color span){color:#ff9a2e!important}
+html.pd-dark a.underline span,html.pd-dark footer a.underline span{color:#b69cff!important}
+html.pd-dark :is(.butn-bg,.butn-bg span,.pd-wa,.pd-wa i,.navbar .butn span){color:#fff!important}
+html.pd-dark .stroke{color:transparent!important;-webkit-text-stroke:1px #8fb4cc!important}
+html.pd-dark :is(input,textarea,select){background:#0c2233!important;color:#fff!important;border-color:rgba(255,255,255,.16)!important}
+html.pd-dark ::placeholder{color:#9fb3c2!important}
+html.pd-dark :is(.bord,.bord-thin-top,.bord-thin-bottom,.bord-bottom-grd,.bord-top-grd,footer *,hr){border-color:rgba(255,255,255,.1)!important}
+html.pd-dark .brand-logo img{content:url(/assets/imgs/logo-dark.png)}
+html.pd-dark .pd-theme{background:#0c2233;color:#ff9a2e;border-color:rgba(255,255,255,.18)}
+html.pd-dark .testimonials .screenshot-wrapper{background:#fff!important}
+html.pd-dark .page-header:after,html.pd-dark .page-header:before{background:none!important}
+.navbar .pd-theme{position:relative;z-index:20}
+@media (max-width:991px){.navbar .pd-theme{order:2}.navbar .navbar-toggler{order:3;margin-left:0}.navbar .navbar-collapse{order:4}}
+
+/* Slim title banner */
+.page-header.section-padding{position:relative;overflow:hidden;padding-top:40px!important;padding-bottom:44px!important;min-height:0!important}
+.page-header .container.pt-80{position:relative;z-index:2;padding-top:88px!important}
+.page-header.page-header{background:radial-gradient(40% 90% at 18% 20%,rgba(78,0,235,.16),transparent 70%),radial-gradient(38% 90% at 84% 80%,rgba(246,120,0,.15),transparent 70%),#fff!important}
+.page-header h1.fz-80{font-size:clamp(30px,4.6vw,58px)!important;margin:0}
+.page-header h1:after{content:'Prayag Digital Advertising & Marketing Agency';display:block;margin-top:14px;font-size:14px;font-weight:500;letter-spacing:1.5px;line-height:1.6;opacity:.65}
+.page-header+section.section-padding{padding-top:56px!important}
+/* Call to action box */
+.pd-cta-box{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;padding:56px 60px;border-radius:28px;background:linear-gradient(120deg,#4e00eb,#6d22ff 60%,#f67800 140%);box-shadow:0 30px 60px rgba(78,0,235,.25)}
+.pd-cta-box h2{margin:0;color:#fff!important;font-size:clamp(28px,3.6vw,46px);font-weight:700}
+.pd-cta-btn{display:inline-flex;gap:10px;align-items:center;padding:16px 32px;border-radius:40px;background:#fff;color:#4e00eb!important;font-weight:600;transition:transform .3s}
+.pd-cta-btn:hover{transform:translateY(-4px)}
+/* How It Works timeline */
+.pd-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;list-style:none;padding:0;margin:0;position:relative}
+.pd-steps:before{content:'';position:absolute;left:0;right:0;top:27px;height:3px;background:linear-gradient(90deg,#4e00eb,#f67800);transform-origin:left;animation:pd-line 1.6s ease both}
+@supports (animation-timeline:view()){.pd-steps:before{animation:pd-line linear both;animation-timeline:view();animation-range:entry 20% cover 45%}}
+@keyframes pd-line{from{transform:scaleX(0)}}
+.pd-num{position:relative;display:flex;align-items:center;justify-content:center;width:56px;height:56px;margin-bottom:24px;border-radius:50%;background:#4e00eb;color:#fff!important;font-weight:700;box-shadow:0 0 0 8px rgba(78,0,235,.12)}
+.pd-steps h6{margin-bottom:12px}
+/* Service visual */
+.pd-visual{height:100%;min-height:380px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;padding:36px;border-radius:24px;background:radial-gradient(80% 60% at 100% 100%,rgba(246,120,0,.55),transparent 70%),linear-gradient(150deg,#003c5a,#4e00eb);box-shadow:0 30px 60px rgba(0,60,90,.22)}
+.pd-visual .pd-ico{width:96px;filter:brightness(0) invert(1);animation:pd-float 6s ease-in-out infinite}
+.pd-visual ul{list-style:none;padding:0;margin:0}
+.pd-visual li{margin-top:10px;padding:12px 16px;border-radius:12px;background:rgba(255,255,255,.14);color:#fff!important;font-size:14px}
+.pd-visual strong{color:#fff!important;font-size:24px}
+/* Result case cards */
+.pd-case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.pd-case{display:block;padding:18px;border-radius:20px;border:1px solid rgba(0,60,90,.1);background:#fff;box-shadow:0 14px 34px rgba(0,60,90,.08);transition:transform .35s,box-shadow .35s}
+.pd-case:hover{transform:translateY(-8px);box-shadow:0 24px 48px rgba(78,0,235,.16)}
+.pd-shot{display:block;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#fff}
+.pd-shot img{width:100%;height:100%;object-fit:contain}
+.pd-case h5{margin:18px 0 8px;font-size:19px}
+.pd-case p{margin:0;font-size:14px;line-height:1.7}
+@media (min-width:992px){.intro-accord .img{max-width:380px;margin:0 auto}}
+@media (max-width:991px){.pd-case-grid{grid-template-columns:repeat(2,1fr)}.pd-steps{grid-template-columns:1fr 1fr}.pd-steps:before{display:none}}
+@media (max-width:767px){.pd-case-grid,.pd-steps{grid-template-columns:1fr}.pd-cta-box{padding:36px 24px;text-align:center;justify-content:center}.pd-visual{min-height:320px;margin-top:30px}.page-header h1:after{font-size:12px}}
+/* Dark theme for new blocks */
+html.pd-dark .page-header.page-header{background:radial-gradient(40% 90% at 18% 20%,rgba(78,0,235,.35),transparent 70%),radial-gradient(38% 90% at 84% 80%,rgba(246,120,0,.2),transparent 70%),#06141f!important}
+html.pd-dark .pd-case{background:#0c2233!important;border-color:rgba(255,255,255,.1)}
+html.pd-dark .pd-cta-btn,html.pd-dark .pd-cta-btn span{color:#4e00eb!important}
+html.pd-dark .pd-visual div{background:transparent}

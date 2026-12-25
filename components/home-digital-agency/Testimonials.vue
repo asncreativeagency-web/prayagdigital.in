@@ -73,6 +73,7 @@
                   </div>
                 </SwiperSlide>
               </Swiper>
+              <div class="pd-progress"></div>
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="256.721"
@@ -127,7 +128,7 @@
 import { ref } from 'vue';
 import testimonialsData from '@/data/testimonials';
 import { Swiper, SwiperSlide } from 'swiper/vue';
-import { Navigation, Pagination } from 'swiper';
+import { Navigation, Pagination, Autoplay } from 'swiper';
 
 const lightboxImage = ref(null);
 const openLightbox = (imgUrl) => {
@@ -135,7 +136,8 @@ const openLightbox = (imgUrl) => {
 };
 
 const swiperOptions = {
-  modules: [Navigation, Pagination],
+  modules: [Navigation, Pagination, Autoplay],
+  autoplay: { delay: 4500, disableOnInteraction: false, pauseOnMouseEnter: true },
   slidesPerView: 1,
   loop: true,
   speed: 1000,
@@ -146,7 +148,8 @@ const swiperOptions = {
     prevEl: '.testimonials .swiper-button-prev',
   },
   pagination: {
-    el: '.swiper-pagination',
+    el: '.testimonials .pd-progress',
+    type: 'progressbar',
   },
 };
 </script>
@@ -160,10 +163,10 @@ const swiperOptions = {
   width: 100%;
   border-radius: 12px;
   overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(0, 60, 90, 0.08);
   box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
   cursor: pointer;
-  background: #0d0d0d;
+  background: #ffffff;
   transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .screenshot-wrapper:hover {
@@ -197,14 +200,14 @@ const swiperOptions = {
   opacity: 1;
 }
 .zoom-icon {
-  stroke: #fff;
+  stroke: #003c5a;
   margin-bottom: 8px;
   transform: translateY(10px);
   transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .zoom-text {
   font-size: 13px;
-  color: #fff;
+  color: #003c5a;
   font-weight: 500;
   letter-spacing: 1px;
   text-transform: uppercase;
@@ -234,9 +237,9 @@ const swiperOptions = {
   position: absolute;
   top: 30px;
   right: 30px;
-  color: #fff;
+  color: #003c5a;
   border: none;
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(0, 60, 90, 0.1);
   width: 50px;
   height: 50px;
   border-radius: 50%;
@@ -247,7 +250,7 @@ const swiperOptions = {
   cursor: pointer;
 }
 .lightbox-close:hover {
-  background: rgba(255, 255, 255, 0.2);
+  background: rgba(0, 60, 90, 0.2);
   transform: rotate(90deg);
 }
 .lightbox-content {
@@ -257,7 +260,7 @@ const swiperOptions = {
   overflow: hidden;
   box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
   cursor: default;
-  background: #0d0d0d;
+  background: #ffffff;
 }
 .lightbox-content img {
   max-width: 100%;

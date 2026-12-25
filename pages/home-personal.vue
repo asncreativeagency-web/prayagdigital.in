@@ -12,7 +12,6 @@
         <About />
         <Portfolio />
         <Skills />
-        <Testimonials />
         <Blog />
         <Marq2 />
       </main>
@@ -30,7 +29,6 @@ import Navbar from '@/components/common/Navbar';
 import Marq2 from '@/components/common/Marq2';
 import Header from '@/components/home-personal/Header';
 import Blog from '@/components/home-digital-agency/Blog';
-import Testimonials from '@/components/home-modern-studio/Testimonials';
 import Marq from '@/components/home-personal/Marq';
 import About from '@/components/home-personal/About';
 import Portfolio from '@/components/home-personal/Portfolio';

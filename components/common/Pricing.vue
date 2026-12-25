@@ -86,20 +86,20 @@ const props = defineProps({
 .item {
   transition: all 0.3s ease;
   position: relative;
-  background: rgba(255, 255, 255, 0.02);
+  background: rgba(0, 60, 90, 0.02);
 }
 .item:hover {
   transform: translateY(-5px);
-  border-color: rgba(255, 255, 255, 0.3) !important;
+  border-color: rgba(0, 60, 90, 0.3) !important;
 }
 .active-plan {
-  border-color: #fd5b38 !important;
-  box-shadow: 0 10px 30px rgba(253, 91, 56, 0.1);
-  background: rgba(253, 91, 56, 0.02);
+  border-color: #f67800 !important;
+  box-shadow: 0 10px 30px rgba(246, 120, 0, 0.1);
+  background: rgba(246, 120, 0, 0.02);
 }
 .active-plan:hover {
-  border-color: #fd5b38 !important;
-  background: rgba(253, 91, 56, 0.04);
+  border-color: #f67800 !important;
+  background: rgba(246, 120, 0, 0.04);
 }
 .type {
   text-transform: uppercase;

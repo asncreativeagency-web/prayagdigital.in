@@ -9,7 +9,7 @@
         <div class="col-12">
           <div class="text-center">
             <h1 class="text-u ls1 fz-80">
-              <span class="fw-200">Masonry</span>
+              Our <span class="fw-200">Results</span>
             </h1>
           </div>
         </div>

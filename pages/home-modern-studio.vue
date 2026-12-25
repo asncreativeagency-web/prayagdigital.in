@@ -14,7 +14,6 @@
         <Portfolio />
         <Feat />
         <Team />
-        <Testimonials />
         <Blog />
         <Marq2 />
       </main>
@@ -38,7 +37,6 @@ import Numbers from '@/components/home-modern-studio/Numbers';
 import Portfolio from '@/components/home-modern-studio/Portfolio';
 import Feat from '@/components/home-modern-studio/Feat';
 import Team from '@/components/home-modern-studio/Team';
-import Testimonials from '@/components/home-modern-studio/Testimonials';
 
 // useHead({
 //   script: [{ src: '/assets/js/smoother-script.js', defer: true }],

@@ -90,6 +90,6 @@ const swiperOptions = {
 </script>
 <style>
 .work-crev .swiper-pagination .swiper-pagination-progressbar-fill {
-  background: #fff;
+  background: #003c5a;
 }
 </style>

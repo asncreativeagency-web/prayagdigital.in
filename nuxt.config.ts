@@ -12,7 +12,7 @@ export default defineNuxtConfig({
   },
   app: {
     head: {
-      title: 'Prayag Digital | Digital Marketing Agency',
+      title: 'Prayag Digital | Performance Marketing Agency',
       htmlAttrs: {
         lang: 'en',
       },
@@ -46,7 +46,7 @@ export default defineNuxtConfig({
         },
         {
           name: 'theme-color',
-          content: '#0f4c3a',
+          content: '#4e00eb',
         },
 
         // Open Graph / Facebook / WhatsApp
@@ -60,7 +60,7 @@ export default defineNuxtConfig({
         },
         {
           property: 'og:title',
-          content: 'Prayag Digital | Digital Marketing Agency',
+          content: 'Prayag Digital | Performance Marketing Agency',
         },
         {
           property: 'og:description',
@@ -98,7 +98,7 @@ export default defineNuxtConfig({
         },
         {
           name: 'twitter:title',
-          content: 'Prayag Digital | Digital Marketing Agency',
+          content: 'Prayag Digital | Performance Marketing Agency',
         },
         {
           name: 'twitter:description',
@@ -126,10 +126,11 @@ export default defineNuxtConfig({
         },
         { rel: 'stylesheet', href: '/assets/css/plugins.css' },
         { rel: 'stylesheet', href: '/assets/css/style.css' },
+        { rel: 'stylesheet', href: '/assets/css/premium.css' },
       ],
       script: [
+        { children: "try{if(localStorage.getItem('pd-theme')==='dark')document.documentElement.classList.add('pd-dark')}catch(e){}" },
         { src: '/assets/js/plugins.js' },
-        { src: '/assets/js/TweenMax.min.js' },
         { src: '/assets/js/charming.min.js' },
         { src: '/assets/js/countdown.js' },
         { src: '/assets/js/ScrollTrigger.min.js' },

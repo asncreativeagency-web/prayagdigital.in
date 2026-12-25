@@ -18,9 +18,6 @@
             <h6 class="mt-30 mb-15">
               <a href="mailto:prayagdigital.in@gmail.com">prayagdigital.in@gmail.com</a>
             </h6>
-            <a href="tel:+919235462307" class="underline">
-              <span class="fz-22 main-color">+91 92354 62307</span>
-            </a>
           </div>
         </div>
         <div class="col-lg-2">
@@ -80,7 +77,7 @@
           </div>
           <div class="col-md-6 text-center text-md-end mt-3 mt-md-0">
             <p class="fz-14">
-              Designed & Developed by <a href="https://fraylontech.com" target="_blank" rel="noopener noreferrer" style="color: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: 4px;">Fraylon Technologies</a>
+              Designed & Developed by <a href="https://fraylontech.com" target="_blank" rel="noopener noreferrer" style="color: #4e00eb; font-weight: 600; text-decoration: underline; text-underline-offset: 4px;">Fraylon Technologies</a>
             </p>
           </div>
         </div>

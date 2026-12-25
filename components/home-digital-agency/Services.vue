@@ -232,9 +232,9 @@ onMounted(() => {
     width: 280px !important;
     height: 380px !important;
     padding: 40px 25px !important;
-    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    border: 1px solid rgba(0, 60, 90, 0.08) !important;
     border-radius: 16px !important;
-    background: rgba(255, 255, 255, 0.03) !important;
+    background: rgba(0, 60, 90, 0.03) !important;
     scroll-snap-align: center;
     transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1), 
                 border-color 0.3s ease, 
@@ -242,8 +242,8 @@ onMounted(() => {
   }
   
   .services-modern .item.active {
-    border-color: rgba(255, 255, 255, 0.2) !important;
-    background: rgba(255, 255, 255, 0.07) !important;
+    border-color: rgba(0, 60, 90, 0.2) !important;
+    background: rgba(0, 60, 90, 0.07) !important;
     transform: scale(1.02) !important;
   }
 

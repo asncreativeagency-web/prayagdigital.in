@@ -157,6 +157,11 @@
         </ul>
       </div>
 
+      <button type="button" class="pd-theme" aria-label="Switch between white and dark theme">
+        <span class="pd-l"><i class="fas fa-moon"></i><em>Dark</em></span>
+        <span class="pd-d"><i class="fas fa-sun"></i><em>White</em></span>
+      </button>
+
       <div class="contact-button">
         <NuxtLink
           to="/page-contact"

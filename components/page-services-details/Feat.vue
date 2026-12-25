@@ -1,75 +1,28 @@
 <template>
-  <section class="feat">
+  <section class="feat pd-how section-padding">
     <div class="container">
-      <div class="sec-head mb-80">
-        <div class="d-flex align-items-center mb-30">
-          <h2 class="fw-600 fz-70 text-u d-rotate wow">
-            <span class="rotate-text">
-              How It <span class="fw-200">Work</span>
-            </span>
-          </h2>
-          <div class="ml-auto vi-more">
-            <a href="#0" class="butn butn-sm butn-bord radius-30">
-              <span>View All</span>
-            </a>
-            <span class="icon ti-arrow-top-right"></span>
-          </div>
-        </div>
-        <h6 class="sub-title main-color d-flex align-items-center">
-          <span>Our approach</span>
-          <span class="thin"></span>
-        </h6>
-      </div>
-      <div class="row">
-        <div class="col-lg-3 col-md-6">
-          <div class="item-box radius-15 md-mb50">
-            <div class="icon-img-70 mb-40 opacity-3">
-              <img src="/assets/imgs/serv-icons/3.png" alt="" />
-            </div>
-            <span class="mb-30 p-color">01 .</span>
-            <h6 class="mb-20">Strategy & Audit</h6>
-            <p>
-              We analyze your current presence and market position to build a tailored roadmap for growth.
-            </p>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-6">
-          <div class="item-box radius-15 md-mb50">
-            <div class="icon-img-70 mb-40 opacity-3">
-              <img src="/assets/imgs/serv-icons/4.png" alt="" />
-            </div>
-            <span class="mb-30 p-color">02 .</span>
-            <h6 class="mb-20">Campaign Setup</h6>
-            <p>
-              Precise targeting and creative ad setup across Meta, Google, and other relevant channels.
-            </p>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-6">
-          <div class="item-box radius-15 sm-mb50">
-            <div class="icon-img-70 mb-40 opacity-3">
-              <img src="/assets/imgs/serv-icons/5.png" alt="" />
-            </div>
-            <span class="mb-30 p-color">03 .</span>
-            <h6 class="mb-20">Optimization</h6>
-            <p>
-              Continuous monitoring and A/B testing to lower costs and maximize conversion rates.
-            </p>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-6">
-          <div class="item-box radius-15">
-            <div class="icon-img-70 mb-40 opacity-3">
-              <img src="/assets/imgs/serv-icons/6.png" alt="" />
-            </div>
-            <span class="mb-30 p-color">04 .</span>
-            <h6 class="mb-20">Scale & Report</h6>
-            <p>
-              Scaling winning campaigns while providing transparent, data-driven performance reports.
-            </p>
-          </div>
+      <div class="sec-head mb-60">
+        <h6 class="sub-title main-color mb-10">Our approach</h6>
+        <div class="d-flex align-items-center">
+          <h2 class="fw-600">How It <span class="fw-200">Works</span></h2>
+          <NuxtLink to="/page-services" class="butn butn-sm butn-bord radius-30 ml-auto"><span>View All</span></NuxtLink>
         </div>
       </div>
+      <ol class="pd-steps">
+        <li v-for="(s, i) in steps" :key="s[0]">
+          <span class="pd-num">0{{ i + 1 }}</span>
+          <h6>{{ s[0] }}</h6>
+          <p>{{ s[1] }}</p>
+        </li>
+      </ol>
     </div>
   </section>
 </template>
+<script setup>
+const steps = [
+  ['Strategy & Audit', 'We analyze your current presence and market position to build a tailored roadmap for growth.'],
+  ['Campaign Setup', 'Precise targeting and creative ad setup across Meta, Google, and other relevant channels.'],
+  ['Optimization', 'Continuous monitoring and A/B testing to lower costs and maximize conversion rates.'],
+  ['Scale & Report', 'Scaling winning campaigns while providing transparent, data-driven performance reports.'],
+];
+</script>

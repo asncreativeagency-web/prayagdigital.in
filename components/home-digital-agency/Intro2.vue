@@ -13,7 +13,7 @@
               <h6 class="sub-title main-color mb-15">Why choose us?</h6>
               <h3>
                 The creative process behind <br />
-                our digital marketing.
+                our performance marketing.
               </h3>
             </div>
             <div class="accordion bord">

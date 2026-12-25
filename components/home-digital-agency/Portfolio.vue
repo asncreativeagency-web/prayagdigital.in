@@ -155,7 +155,7 @@ function handleMouseEnter(event) {
 
 <style scoped>
 .portfolio-tab.crev .cluom h4 a {
-  color: #fff !important;
+  color: #003c5a !important;
   -webkit-text-stroke: 0px transparent !important;
 }
 </style>

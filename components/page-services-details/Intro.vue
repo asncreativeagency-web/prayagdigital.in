@@ -62,8 +62,12 @@
           </div>
         </div>
         <div class="col-lg-4">
-          <div class="img-full fit-img">
-            <img src="/assets/imgs/intro/2.jpg" alt="" />
+          <div class="pd-visual">
+            <img class="pd-ico" :src="`/assets/imgs/serv-icons/${visual[0]}.png`" alt="" />
+            <ul>
+              <li v-for="(item, i) in (data?.list || defaultList).slice(0, 3)" :key="i" aria-hidden="true">{{ item }}</li>
+            </ul>
+            <strong>{{ visual[1] }}</strong>
           </div>
         </div>
       </div>
@@ -72,6 +76,14 @@
 </template>
 <script setup>
 const props = defineProps(['data']);
+const visuals = {
+  'meta-ads': [3, 'Meta Ads'], 'google-ads': [4, 'Google Ads'], ppc: [5, 'Pay Per Click'],
+  shopify: [4, 'Shopify'], 'social-media': [6, 'Social Media'], 'video-editing': [5, 'Video Editing'],
+  'graphic-design': [6, 'Graphic Design'], 'logo-design': [3, 'Logo Design'], 'brand-building': [4, 'Brand Building'],
+  'lead-generation': [5, 'Lead Generation'], 'indian-dropshipping': [3, 'Indian Dropshipping'],
+  'international-dropshipping': [6, 'International Dropshipping'],
+};
+const visual = visuals[useRoute().path.replace(/^\/service-|\/$/g, '')] || [3, 'Prayag Digital'];
 const defaultList = [
   'Meta Ads (Facebook & Instagram)',
   'Google Ads & PPC',

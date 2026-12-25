@@ -96,7 +96,7 @@ onMounted(() => {
 /* Hover effects on floating elements (no movement or scale changes) */
 .feat .item-box:hover .service-icon {
   opacity: 0.8;
-  filter: drop-shadow(0 0 8px rgba(138, 70, 255, 0.4));
+  filter: drop-shadow(0 0 8px rgba(78, 0, 235, 0.4));
 }
 
 .feat .item-box:hover .title-link {
@@ -116,7 +116,7 @@ onMounted(() => {
   width: 60px;
   height: 60px;
   object-fit: contain;
-  opacity: 0.3;
+  opacity: 0.85;
   transition: all 0.4s ease;
 }
 
@@ -126,14 +126,14 @@ onMounted(() => {
   font-size: 13px;
   font-weight: 600;
   letter-spacing: 2px;
-  color: rgba(138, 70, 255, 0.8);
+  color: rgba(78, 0, 235, 0.8);
   display: block;
 }
 
 .feat .item-box h6.title-link {
   font-size: 20px !important;
   font-weight: 600;
-  color: #ffffff;
+  color: #003c5a;
   line-height: 1.4;
   transition: color 0.3s ease;
 }
@@ -141,7 +141,7 @@ onMounted(() => {
 .feat .item-box p.desc-text {
   font-size: 14px !important;
   line-height: 1.65;
-  color: #b7b7b7;
+  color: #4a5b6b;
   margin: 0;
   font-weight: 400;
 }
